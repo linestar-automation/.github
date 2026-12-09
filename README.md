@@ -1,28 +1,52 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/linestar-automation/.github/main/assets/banner.png" alt="Linestar Automation — Industrial Automation &amp; Controls · Austin, TX" width="100%">
+  <img src="assets/banner.svg" width="100%" alt="Linestar Automation. Industrial automation and controls engineering, Austin, TX. Illustration: a control loop settling on its setpoint.">
 </p>
 
-# Linestar Automation
+# `.github`: the organisation's public face and defaults
 
-**Industrial Automation & Controls Engineering · Austin, TX**
+This repo controls three things for the whole `linestar-automation` organisation. It holds no product code.
 
-Linestar Automation is a design-build industrial automation and controls shop, and a DBA of **LSA Labs LLC**. We engineer custom machine controls, PLC/SCADA systems, and plant telemetry for manufacturers and machine builders.
+> **This repo is public.** Everything in it can be read by anyone. Never put a customer's name, a machine detail,
+> an internal link, or the name of a private repo here.
 
-The work is backed by **Frank Zeiler's 40+ years** of hands-on industrial automation, custom machine controls, PLC/SCADA, and instrumentation engineering, and by his leadership as **President of the [ISA Bluebonnet Section](https://connect.isa.org/communities/community-home?CommunityKey=1d16157a-fa10-41cc-8525-a17aaec80501)** (Central Texas).
+## What is here and where it shows up
 
-## Three pillars
+| File | Where GitHub shows it |
+| --- | --- |
+| [`profile/README.md`](profile/README.md) | The organisation's front page, [github.com/linestar-automation](https://github.com/linestar-automation), for every visitor |
+| [`SECURITY.md`](SECURITY.md) | The security policy of every repo in the organisation that has none of its own |
+| [`.github/pull_request_template.md`](.github/pull_request_template.md) | The starting text of a new pull request in every repo that has no template of its own |
+| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | The choices offered for a new issue in every repo that has no templates of its own |
+| [`assets/`](assets) | The mark and the profile artwork. Nothing is shown from here unless a page links to it |
+| `README.md` (this file) | Only here, when someone opens this repo |
 
-**1. Custom Machine Controls & PLC/SCADA Engineering**  
-Rockwell/Allen-Bradley, Siemens, Beckhoff, and Yaskawa. OPC-UA, Modbus, and EtherNet/IP. Control panels designed to UL 508A standards, and legacy plant retrofits.
+A repo's own file always wins over a default from here.
 
-**2. Support / Monitor / Assure**  
-Recurring plant telemetry, alarming, and remote diagnostics retainers for installed machines.
+## Changing the public profile
 
-**3. AI-Assisted Commissioning & Diagnostics**  
-Modern AI copilot workflows built on 40+ years of controls engineering expertise.
+1. Branch, edit `profile/README.md`, and open a pull request. One approval is needed; nobody merges their own.
+2. Images on the profile must use full `https://raw.githubusercontent.com/linestar-automation/.github/main/assets/...`
+   addresses, so a new image only appears once the pull request is merged.
+3. State only what is true today. No claim about a service, a customer or a result that we could not show.
+4. Check every link from a browser that is not signed in. A link to a private repo is a dead link for the public.
 
-## Website
+## Brand, in brief
 
-The public site is **[linestarautomation.com](https://linestarautomation.com)**. Source lives in [`linestar-automation/linestarautomation.com`](https://github.com/linestar-automation/linestarautomation.com).
+| | |
+| --- | --- |
+| Ground | Obsidian `#090A0D`, with charcoal `#111318` panels |
+| Type and lines | White `#FFFFFF`, slate `#D4D4D8` and `#A1A1AA` |
+| Accent | Cyan `#22D3EE`, used for the live signal and for motion |
+| States | Emerald `#10B981` ready, amber `#F59E0B` waiting. Crimson `#EF4444` means stop or fault, never decoration |
+| Typeface | Archivo Expanded ExtraLight, upper case, wide tracking |
+| Mark | [`assets/mark.svg`](assets/mark.svg): the line and star. Do not redraw, recolour or stretch it |
 
-[linestarautomation.com](https://linestarautomation.com) · [info@linestarautomation.com](mailto:info@linestarautomation.com)
+Artwork is SVG with its type turned into outlines, because GitHub does not load fonts inside an image. Motion is one
+slow loop with nothing flashing, and a still picture for readers who ask for reduced motion. Each drawing is labelled
+an illustration. The files in `assets/` are made by a small generator kept with our internal tools; change the
+artwork there, not by hand.
+
+## Members
+
+Signed-in members of the organisation see a second, private page on the organisation's front page, with the map of
+repos and the rules for changes.
